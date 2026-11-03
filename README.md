@@ -6,7 +6,7 @@ Base teórica: Murphy, *Probabilistic Machine Learning: An Introduction*, Seçã
 
 **App interativo:** [kernel-pca-do-zero.streamlit.app](https://kernel-pca-do-zero.streamlit.app) — escolha o conjunto, o kernel e o γ e veja se a 1ª componente separa as classes.
 
-![App](images/app.png)
+![App](app.png)
 
 ## O que tem no notebook
 
