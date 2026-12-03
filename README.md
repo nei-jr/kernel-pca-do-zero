@@ -2,8 +2,6 @@
 
 Implementação do Kernel PCA a partir da derivação matemática, sem usar a versão pronta do scikit-learn (ela aparece só para conferir os resultados).
 
-Base teórica: Murphy, *Probabilistic Machine Learning: An Introduction*, Seção 20.4.6.
-
 **App interativo:** [kernel-pca-do-zero.streamlit.app](https://kernel-pca-do-zero.streamlit.app) — escolha o conjunto, o kernel e o γ e veja se a 1ª componente separa as classes.
 
 ![App](app.png)
@@ -15,7 +13,7 @@ Base teórica: Murphy, *Probabilistic Machine Learning: An Introduction*, Seçã
 - Classe `KernelPCA` com `fit`, `transform` e `fit_transform`
 - Verificações numéricas e experimentos em círculos concêntricos e meias-luas
 
-## Estrutura
+## Arquivos
 
 | Arquivo | Conteúdo |
 |---|---|
@@ -35,8 +33,8 @@ Regressão logística usando **só a 1ª componente** nos círculos concêntrico
 
 | Método | Acurácia |
 |---|---|
-| PCA linear | 0.450 |
-| Kernel PCA (RBF, γ = 5) | 1.000 |
+| PCA linear | 0,450 |
+| Kernel PCA (RBF, γ = 5) | 1,000 |
 
 ## Como rodar
 
@@ -45,3 +43,7 @@ pip install -r requirements.txt
 streamlit run app.py               # app
 pip install jupyter && jupyter notebook kernel_pca.ipynb  # notebook
 ```
+
+## Referências
+
+Murphy, K. P. *Probabilistic Machine Learning: An Introduction*. MIT Press, 2022. Seção 20.4.6 (Kernel PCA).
